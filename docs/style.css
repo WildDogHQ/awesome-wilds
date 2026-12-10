@@ -1,0 +1,102 @@
+/* Awesome Wilds — 暗色荧光族：硬边 + 发丝线 + 单一青色强调 */
+:root {
+  --bg: #0A0C10;
+  --bg2: #151A21;
+  --bg3: #1E252E;
+  --ink: #ECF4FB;
+  --ink2: #A0B1C3;
+  --ink3: #6F8296;
+  --accent: #4EE9E0;
+  --line: #1E252E;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--bg); }
+body {
+  color: var(--ink);
+  font: 16px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 20px 96px;
+}
+a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--bg3); }
+a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.masthead {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 28px;
+  margin-bottom: 8px;
+}
+.kicker {
+  font: 12px/1 ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--ink3);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+h1 {
+  font-size: clamp(40px, 8vw, 64px);
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  font-weight: 700;
+}
+h1 .accent { color: var(--accent); }
+.tagline { color: var(--ink2); margin-top: 14px; max-width: 56ch; }
+.status {
+  margin-top: 18px;
+  font: 13px/1 ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--ink2);
+}
+.status b { color: var(--accent); font-weight: 400; }
+
+nav.cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font: 13px/1.9 ui-monospace, "SF Mono", Menlo, monospace;
+}
+nav.cats a { color: var(--ink2); border: none; }
+nav.cats a:hover { color: var(--accent); }
+
+section { margin-top: 40px; }
+h2 {
+  font: 13px/1 ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+}
+ul.items { list-style: none; }
+ul.items li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--bg2);
+}
+ul.items .name { font-size: 17px; }
+ul.items .desc { color: var(--ink2); font-size: 15px; margin-top: 2px; }
+
+footer {
+  margin-top: 64px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  font: 13px/1.8 ui-monospace, "SF Mono", Menlo, monospace;
+  color: var(--ink3);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+footer a { color: var(--ink3); border: none; }
+footer a:hover { color: var(--accent); }
+.stamp {
+  display: inline-block;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 2px 8px;
+  font: 11px/1.4 ui-monospace, Menlo, monospace;
+  letter-spacing: 0.06em;
+}
