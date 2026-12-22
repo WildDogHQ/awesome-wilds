@@ -19,6 +19,7 @@ Lists like this are supposed to be tamed, alphabetized and exhausted. This one o
 - [Universal Paperclips](https://www.decisionproblem.com/paperclips/) — An idle game that ends with you dismantling the concept of money.
 - [Radio Garden](https://radio.garden) — Spin the globe, listen to any city's live radio right now.
 - [Weave Silk](http://weavesilk.com) — Two lines of mouse input that paint like ceremony.
+- [Bopbop](https://www.bopbop.toys/) — Crack an egg. The chick keeps half the shell as a hat.
 
 ## Wild Desktops
 
