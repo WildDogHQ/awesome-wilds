@@ -13,6 +13,7 @@ Lists like this are supposed to be tamed, alphabetized and exhausted. This one o
 - [WindowSwap](https://window-swap.com) — Borrow someone else's window, somewhere on Earth, for ten minutes.
 - [Pointer Pointer](https://pointerpointer.com) — A photo of someone pointing at your cursor. Every time. Still unsettling.
 - [Zoomquilt](https://zoomquilt.org) — An infinitely zooming painting with no bottom.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Hit New sky and try to pause a lightning bolt in midair. Contains flashes.
 - [Patatap](https://patatap.com) — Your keyboard becomes a drum kit and a light show.
 - [Typatone](https://typatone.com) — Turns anything you type into a melody.
 - [Sandspiel](https://sandspiel.club) — A falling-sand playground: fire, water, plants, and bad decisions.
