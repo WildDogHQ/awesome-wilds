@@ -19,6 +19,7 @@ Lists like this are supposed to be tamed, alphabetized and exhausted. This one o
 - [Universal Paperclips](https://www.decisionproblem.com/paperclips/) — An idle game that ends with you dismantling the concept of money.
 - [Radio Garden](https://radio.garden) — Spin the globe, listen to any city's live radio right now.
 - [Weave Silk](http://weavesilk.com) — Two lines of mouse input that paint like ceremony.
+- [Sensorial](https://sensorial-web-jet.vercel.app/) — Plug in a PS5 controller and a web page makes it rain in your palms.
 
 ## Wild Desktops
 
